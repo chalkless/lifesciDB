@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script src="https://unpkg.com/molstar/build/viewer/molstar.js"></script>
+  <link rel="stylesheet"
+        href="https://unpkg.com/molstar/build/viewer/molstar.css" />
+</head>
+
+<body>
+
+<div id="app"
+     style="width:800px;height:600px;">
+</div>
+
+<script>
+molstar.Viewer.create('app', {
+    layoutIsExpanded: false
+}).then(viewer => {
+
+    viewer.loadStructureFromUrl(
+        'example.pdb',
+        'pdb'
+    );
+
+});
+</script>
+
+</body>
+</html>
